@@ -1,3 +1,4 @@
+![WATCHER Controller](screenshots/watcher_main.png)
 # WATCHER
 
 <p align="center">
