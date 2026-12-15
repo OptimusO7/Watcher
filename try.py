@@ -54,7 +54,7 @@ class Client:
         if self.mic_port > 0:
             threads.append(
                 threading.Thread(target=do_connect,
-                                 args=("mic", self.mic_port, 5), daemon=True)
+                                 args=("mic", self.mic_port), daemon=True)
             )
         for t in threads:
             t.start()
