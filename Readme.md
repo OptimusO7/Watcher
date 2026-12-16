@@ -1,5 +1,7 @@
 ![WATCHER Controller](screenshots/watcher_banner2.png)
+<p align="center">
 # WATCHER
+</p>
 
 <p align="center">
   **Monitor · Detect · Track · Protect**
@@ -54,31 +56,20 @@ All monitoring must be conducted with the device owner's informed authorization.
 
 <!-- Upload your main application screenshot below -->
 
-![WATCHER Controller](screenshots/watcher-main.png)
+![WATCHER Controller](screenshots/Screenshot1.png)
 
-### 2. Webcam Monitoring
+### 2. Loading Screen
 
 <!-- Upload webcam interface screenshot below -->
 
-![Webcam Monitoring](screenshots/watcher-webcam.png)
+![Webcam Monitoring](screenshots/Screenshot2.png)
 
-### 3. Screen Mirroring
+### 3. Screen Mirroring, Microphone tapping and webcam streaming
 
 <!-- Upload screen mirroring screenshot below -->
 
-![Screen Mirroring](screenshots/watcher-screen.png)
+![Screen Mirroring](screenshots/Screenshot5.png)
 
-### 4. Microphone Visualization
-
-<!-- Upload microphone waveform screenshot below -->
-
-![Microphone Visualization](screenshots/watcher-microphone.png)
-
-### 5. CLI Builder
-
-<!-- Upload terminal builder screenshot below -->
-
-![CLI Builder](screenshots/watcher-builder.png)
 
 ---
 
@@ -108,29 +99,6 @@ WATCHER follows a client-server architecture.
              │    Screen           │
              │    Microphone       │
              └─────────────────────┘
-```
-
-### Project Structure
-
-```text
-WATCHER/
-│
-├── server.py
-├── reverse.py
-├── requirements.txt
-├── README.md
-│
-├── screenshots/
-│   ├── watcher-main.png
-│   ├── watcher-webcam.png
-│   ├── watcher-screen.png
-│   ├── watcher-microphone.png
-│   └── watcher-builder.png
-│
-└── releases/
-    ├── watcher-client.exe
-    └── watcher-client.bin
-```
 
 ---
 
@@ -169,7 +137,7 @@ The project uses:
 Run:
 
 ```bash
-python server.py
+python watcher.py
 ```
 
 The command-line builder guides you through the configuration process.
@@ -189,7 +157,7 @@ Once initialization is complete, the WATCHER graphical interface displays availa
 On the authorized monitored machine, run:
 
 ```bash
-python reverse.py
+python reverse.py or run generated binares/ executables
 ```
 
 The client connects to the configured controller and streams the available monitoring data.
